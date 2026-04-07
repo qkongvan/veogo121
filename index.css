@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: var(--primary-color, #25496C);
+  --color-brand-primary-hover: var(--primary-hover-color, #113558);
+  --color-brand-secondary: var(--secondary-color, #8F8F8F);
+  --color-brand-accent: var(--accent-color, #25496C);
+  --color-brand-accent-hover: var(--accent-hover-color, #1B3F62);
+  --color-brand-danger: var(--danger-color, #25496C);
+  --color-brand-danger-hover: var(--danger-hover-color, #1B3F62);
+
+  --color-text-main: var(--font-color, #000000);
+  --color-logo-main: var(--logo-color, #25496C);
+}
